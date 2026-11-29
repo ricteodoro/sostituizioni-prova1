@@ -1,0 +1,41 @@
+﻿ORARIO SCOLASTICO DOCENTI;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+PROFESSORI;MATERIA;LUNEDÌ;;;;;;MARTEDÌ;;;;;;MERCOLEDÌ;;;;;;GIOVEDÌ;;;;;;VENERDÌ;;;;;
+;;1^;2^;3^;4^;5^;6^;1^;2^;3^;4^;5^;6^;1^;2^;3^;4^;5^;6^;1^;2^;3^;4^;5^;6^;1^;2^;3^;4^;5^;6^
+Arresta;LETT.;3B;2D;1C;2D;;;3B;3B;;2D;2D;;;;;;1C;3B;1C;3B;R;;;;2D;2D;;;3B;1C
+Caldarola S.;;;;;;;;;;;;;;1B;;;;;;;;;R;1B;;;;;;;
+Danile;;;1A;1A;1E;3B;;;1D;1D;1A;1A;1A;3B;R;3C;;;;;1E;1D;3B;;;;1A;3C;;1D;3B
+Greco;;3D;2C;3A;2A;;;;2A;R;1B;1E;3D;;1B;2A;3A;;;;;3D;3A;2A;1E;;;;3A;3D;2C
+Malcangi;;3A;3A;2A;;3C;;;2A;2A;3A;;;;3A;2A;;1A;3A;1A;1A;R;3C;1A;3A;2A;2A;;;;
+Marcone;;;3E;2E;;2E;;;2E;1F;1F;3E;3E;R;1F;2B;;;;;2B;1F;;2B;;1F;1F;3E;2B;2B;2E
+Quatela;;2E;2E;;3D;1F;3D;3D;1F;;;;;R;2E;2E;3D;;;2E;1F;2E;3D;2C;1F;3D;;2C;;;
+Sciscioli;;1B;1B;2B;R;1D;1D;1D;2B;1D;2B;;;1D;1D;1B;;;;1D;1D;2D;1B;;;;;;2B;2B;1B
+Tarricone;;1E;1E;;;3E;3E;3E;3E;2D;;;;1E;1E;2D;;;;1E;2D;R;3E;1E;;;;;;3E;2D
+Terzulli;;3C;3C;;1C;;;1C;1C;;2C;2C;3C;3C;3C;R;2C;2C;;2C;2C;1C;1C;1C;3C;;;;;;
+Angiulli;MAT.;1C;1C;3C;2C;;;3C;3C;1C;3D;;2C;3D;1C;2C;;R;1C;2C;2C;3C;;;;;2C;1C;;;
+Arresta;;2B;3B;1B;1B;;;1B;1B;R;3E;2B;2B;2B;2B;;3E;3E;;;;;;;;1B;3E;3E;3E;3B;1B
+Berardi;;1A;;3D;3D;3A;3C;1A;3A;3A;;;;;;3C;1A;;1A;1A;1A;R;3A;;;;;;3D;3D;3A
+Bucci;;2A;2A;;;;;2A;1E;R;;2E;1E;;;2E;2E;1E;1E;;2E;2A;2A;1E;;;;;2E;2E;1E
+Sportelli;;2D;1F;1F;;;;X;X;X;X;X;X;X;X;;1F;1F;;;X;X;X;R;1F;1F;1F;X;X;X;X
+Zilli;;;;1D;1D;2D;2D;;;3B;2B;1D;2D;2D;R;;3B;2B;3B;3B;1D;;;;;1D;1D;;;;
+Bonucci;LINGUE;;2B;;3E;3B;1E;2E;2E;3B;3E;;1B;;;2B;3B;R;3E;1B;1E;2E;;;;2B;1B;1E;;;
+Carnicella;;;;3E;3C;1B;1C;;;;;;;2A;1B;3E;3A;;;;;;;;;3A;2A;1C;R;;3C
+Carnicella;;;;3B;;1F;1D;;;;;;;2E;1F;3B;3D;;;;;;;;;3D;2E;1D;;;
+Fabbiano;;2C;1A;3B;;1B;;2B;2C;1E;;;;2D;2A;1B;3B;3A;;;;;;2B;1E;3A;2A;;2D;1A;
+Fabbiano;;;;;1F;;;;;;;;;2E;1F;;3D;;;;;;;;;3D;2E;;;;
+Rutigliano;;;;;;1C;;;;;;;;;;;;;;;;;;;;;;R;1C;;
+Rutigliano;;;;;;1D;;;;;;;;;;;;;;;;;;;;;;R;1D;;
+Parise;;;;X;X;X;2D;2D;3D;;;;;3D;3D;R;1D;;;X;X;;2D;1D;1D;X;X;X;X;X;X
+Albacelli;;;1F;;;;;;;;;1F;;;;;;;;;;;;;;;;1F;;;
+Tarantini;;;;3A;1C;2A;;2C;1C;2A;3A;2C;1A;1A;;;;;;3C;3C;3A;1C;R;2A;;3C;2C;1A;;
+Bevilacqua;TECN.;;;3B;;1B;3A;1A;;;X;X;X;;;2A;2D;;2B;3A;3B;1A;2D;2A;2B;1B;X;X;X;;
+Musio;;;;1D;2C;;;;1D;3C;1E;3D;2E;;;;1C;3C;2C;1C;1F;3D;R;3E;;;2C;1E;1F;3E;
+Caputo;ARTE;;;2B;2A;1A;1B;;P;3A;;;;3A;P;;P;1B;;;2B;P;;;;;P;3B;2A;1A;
+Quercia;;X;X;X;;P;3D;1F;P;R;;;;1F;;;P;P;1D;2D;3D;P;X;X;X;;P;2D;1D;;
+Stragapede;;;;;1E;2C;P;;;P;1C;;;;;;P;R;2C;3E;3E;;3C;P;2E;2E;;;P;3C;1C
+Caldarola G.;MUSICA;;;;;;;;;;;;;;;;;;;R;1F;1F;;;;;;3C;1C;1E;
+Carrieri;;;;2E;1A;2C;1E;R;1A;2E;3C;3B;1C;2C;;1D;2D;1E;3D;;;3E;1C;2D;;3B;;3E;1D;3C;3D
+Danzi;;;;;;;;;;;2A;3A;;2B;;;3A;1B;D;;;;;;;;;;;;
+Lonardelli;ED. FISICA;;;;2B;3A;;3E;1A;3B;;3B;3E;1E;;;2A;;;;1B;2A;2E;3A;1B;1E;R;1A;2E;2B;
+Pellegrini;;1D;3D;2D;;;;X;X;2C;1F;;3C;1D;1C;;;;;;;X;X;;;3C;3D;;2D;1C;2C
+Di Tondo;RELIG.;3E;;1E;1F;;2E;;;;;;;;;;;;;;;;;;;2D;1C;2C;1F;;
+Fabiano R.;;X;X;X;X;X;X;X;X;X;X;X;X;1D;R;1C;2D;3D;1B;2A;3C;;2B;2C;1A;;3B;3A;;;
